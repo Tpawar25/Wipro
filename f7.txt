@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 this is the conflict table in the next 
+=======
+this is the new text i
+>>>>>>> dev
